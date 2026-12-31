@@ -9,14 +9,14 @@ Installed components
 * [Paper][paper] server
 * Systemd service
 * [mcrcon][mcrcon] to interact with the console
-* Daily server backups
-* Lighttpd server (with SSL) for access to DynMap
+* Daily server backups - not enabled
+* Lighttpd server (with SSL) for access to BlueMap
 
 Plugins
 =======
 * [Vault][vault]
-* [EssentialsX][esx]
-* [DynMap][dynmap]
+* [EssentialsX][esx] (With Anti-Build)
+* [BlueMap][bluemap]
 * [LuckPerms][lp]
 * [DeadChest][deadchest]
 * [Multiverse][mv] (Core, Portals, Inventories)
@@ -24,7 +24,7 @@ Plugins
 
 Prereqs
 =======
-* Ubuntu 24.04
+* Ubuntu 26.04
 * A user capable of sudoing
 * Pipenv (for Python dependencies) on your workstation - `pip install pipenv`
 
@@ -33,19 +33,19 @@ Setup
 1. Clone this repository
 2. Get the vault password and put it in a file named `vault-password`. You can,
    of course, start from scratch. All "secret" variables are proxied in
-   `vars.yml`.
+   their roles (look for references to vars that begin with `vault_`).
 3. Install the required Python packages
     ```bash
-    source .envrc # done automatically if you have direnv
     pipenv install
     ```
 
 Configuration
 =============
 * `production` - Server inventory
-* `group_vars/servers/vars.yml` - Configuration values
+* `group_vars/servers/vars.yml` - Global configuration values
 * `group_vars/servers/vault.yml` - Secret configuration values
-* `/files` and `/templates` - Config files for the Minecraft server itself
+* `main.yml` - the list of roles applied to the servers by default
+* `/roles` - the actual Ansible roles
 
 Use
 =====
@@ -55,7 +55,7 @@ $ ansible-playbook main.yml --user <remote_user>
 ```
 
 [ansible]: https://www.ansible.com/
-[dynmap]: https://www.spigotmc.org/resources/dynmap.274/
+[bluemap]: https://bluemap.bluecolored.de/
 [esx]: https://www.spigotmc.org/resources/essentialsx.9089/
 [lp]: https://luckperms.net/
 [mcrcon]: https://github.com/Tiiffi/mcrcon
