@@ -10,58 +10,58 @@ bukkit_plugins:
     checksum: e1e443a08d3280f9dbcb233a8c3a20d4c1286a6d
   - name: DeadChest
     url: 'https://dev.bukkit.org/projects/dead-chest'
-    version: '4.30.0'
+    version: '4.31.1'
     file: dead-chest.jar
-    checksum: 91e670785d99def54ceffa6cdcdb35658bc11c01
+    checksum: 693854a1fd35aeab6a9fa36afb88868fad2874b0
     confdir: 'DeadChest'
     confiles:
       - src: deadchest_config.yml
         dest: config.yml
   - name: EssentialsX
     url: 'https://essentialsx.net/downloads.html'
-    version: '2.21.2'
+    version: '2.22.1'
     file: essentialsx.jar
-    checksum: f678ee85da1a8adf309df163d8b4166d2dc65554
+    checksum: d5b852e73892ef8bb8e3cfaa353acb210ce636a8
     confdir: 'Essentials'
     confiles:
       - src: essentials_config.yml
         dest: config.yml
   - name: EssentialsX AntiBuild
     url: 'https://essentialsx.net/downloads.html'
-    version: '2.21.2'
+    version: '2.22.1'
     file: essentialsx-anti-build.jar
-    checksum: ece694a4fc05612ba4b4d39cfbcf51056d993732
+    checksum: 442fd02fdef0ab65fe3ad117923bd1383e92a76e
   - name: LuckPerms
     url: 'https://luckperms.net/download'
-    version: '5.5.45'
+    version: '5.5.95'
     file: luckperms.jar
-    checksum: c79727c419232555fce4920a3e990730eb40918f
+    checksum: 4d774054d760035aaaad6756c9c2c6d69f1bf69e
     confdir: 'LuckPerms'
   - name: Bluemap
     url: 'https://bluemap.bluecolored.de/'
-    version: '5.20'
+    version: '5.31'
     file: bluemap-spigot.jar
-    checksum: 2c187681b18f7f4d06c82c2af0951b57855998c0
+    checksum: bfa464b414cc155692fd27ecc31ee8889f169cd8
     confdir: 'BlueMap'
     confiles:
       - src: bluemap_core.conf
         dest: core.conf
   - name: Multiverse-Core
     url: 'https://modrinth.com/plugin/multiverse-core'
-    version: '5.6.2'
+    version: '5.9.0'
     file: multiverse-core.jar
-    checksum: e37ee698e5d942c030153a2ac42be458ff32583d
+    checksum: de0e962aabe1ecf084d3110e0f648e69f5bc99d0
     confdir: 'Multiverse-Core'
     confiles:
       - src: multiverse_config.yml
         dest: config.yml
   - name: Multiverse-Inventories
     url: 'https://modrinth.com/plugin/multiverse-inventories'
-    version: '5.3.3'
+    version: '5.3.7'
     file: multiverse-inventories.jar
-    checksum: c7ff5b7a73ea7a47b6c3cc110b100bdd34ac038f
+    checksum: b5e2b02d6410f34a2f162353b7fedae99a0ced06
   - name: Multiverse-Portals
     url: 'https://modrinth.com/plugin/multiverse-portals'
-    version: '5.2.2'
+    version: '5.3.0'
     file: multiverse-portals.jar
-    checksum: 3a8b96023e1171d1a39df26eead268b4d5a84246
+    checksum: bbe872bc0887ed16b6dc7e853299ca05bda4fe79

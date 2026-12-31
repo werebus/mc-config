@@ -11,7 +11,7 @@ chest:
   duration-seconds: 0
   indestructible: true
   max-per-player: 15
-  recovery-mode: inventory-then-ground
+  recovery-mode: inventory
   block-type: chest
   drop-items-on-timeout: true
   loot:
